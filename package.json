@@ -1,0 +1,18 @@
+{
+  "name": "mobile-vision-agent",
+  "version": "0.2.0",
+  "description": "Standalone vision-based mobile test agent for Android (ADB) and iOS (simctl + idb). Give it a test case in plain English; it drives the device using a vision model. No dependencies.",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "mobile-vision-agent": "src/cli.ts"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "test": "node --test test/",
+    "start": "node src/cli.ts",
+    "test:unit": "node --test test/"
+  }
+}

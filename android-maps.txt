@@ -1,0 +1,9 @@
+platform: android
+app_id: com.google.android.apps.maps
+max_steps: 50
+captures: yes
+---
+
+1. open the Maps app and wait until the map screen loads.
+2. search for fremont, and select it from the search results.
+3. Assert that the map has centered on Fremont and relevant points of interest are visible.

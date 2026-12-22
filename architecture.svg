@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1010" viewBox="0 0 1600 1010" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748b"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="1010" fill="#f8fafc"/>
+  <text x="800" y="66" font-size="40" fill="#0f172a" font-weight="700" text-anchor="middle">How the Mobile Test Agent Works</text>
+  <text x="800" y="106" font-size="20" fill="#475569" text-anchor="middle">Describe a test in plain English. An AI looks at the phone screen and taps through the app, like a person would.</text>
+  <rect x="35" y="150" width="270" height="250" rx="14" fill="#ffffff" stroke="#0ea5e9" stroke-width="2"/>
+  <circle cx="69" cy="184" r="20" fill="#4f46e5"/>
+  <text x="69" y="191" font-size="20" fill="#ffffff" font-weight="700" text-anchor="middle">1</text>
+  <text x="53" y="242" font-size="20" fill="#0f172a" font-weight="700">Write a test</text>
+  <text x="53" y="278" font-size="16" fill="#334155">Describe what to check in</text>
+  <text x="53" y="302" font-size="16" fill="#334155">plain English. For example:</text>
+  <text x="53" y="326" font-size="16" fill="#334155">“Search for Fremont and</text>
+  <text x="53" y="350" font-size="16" fill="#334155">check the map.”</text>
+  <line x1="53" y1="356" x2="287" y2="356" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="53" y="380" font-size="13" fill="#64748b">tests/*.txt or a prompt</text>
+  <!-- tag font: monospace-like -->
+  <rect x="350" y="150" width="270" height="250" rx="14" fill="#ffffff" stroke="#0ea5e9" stroke-width="2"/>
+  <circle cx="384" cy="184" r="20" fill="#4f46e5"/>
+  <text x="384" y="191" font-size="20" fill="#ffffff" font-weight="700" text-anchor="middle">2</text>
+  <text x="368" y="242" font-size="20" fill="#0f172a" font-weight="700">Look at the screen</text>
+  <text x="368" y="278" font-size="16" fill="#334155">Take a picture of the screen</text>
+  <text x="368" y="302" font-size="16" fill="#334155">and list the buttons and</text>
+  <text x="368" y="326" font-size="16" fill="#334155">text on it.</text>
+  <line x1="368" y1="356" x2="602" y2="356" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="368" y="380" font-size="13" fill="#64748b">screenshot + UI element list</text>
+  <!-- tag font: monospace-like -->
+  <rect x="665" y="150" width="270" height="250" rx="14" fill="#ffffff" stroke="#0ea5e9" stroke-width="2"/>
+  <circle cx="699" cy="184" r="20" fill="#4f46e5"/>
+  <text x="699" y="191" font-size="20" fill="#ffffff" font-weight="700" text-anchor="middle">3</text>
+  <text x="683" y="242" font-size="20" fill="#0f172a" font-weight="700">Pick the next move</text>
+  <text x="683" y="278" font-size="16" fill="#334155">An AI picks one action:</text>
+  <text x="683" y="302" font-size="16" fill="#334155">a tap, swipe, typing, or</text>
+  <text x="683" y="326" font-size="16" fill="#334155">going back.</text>
+  <line x1="683" y1="356" x2="917" y2="356" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="683" y="380" font-size="13" fill="#64748b">Haiku or Claude / Gemini vision</text>
+  <!-- tag font: monospace-like -->
+  <rect x="980" y="150" width="270" height="250" rx="14" fill="#ffffff" stroke="#0ea5e9" stroke-width="2"/>
+  <circle cx="1014" cy="184" r="20" fill="#4f46e5"/>
+  <text x="1014" y="191" font-size="20" fill="#ffffff" font-weight="700" text-anchor="middle">4</text>
+  <text x="998" y="242" font-size="20" fill="#0f172a" font-weight="700">Check the answer</text>
+  <text x="998" y="278" font-size="16" fill="#334155">Make sure the action is part</text>
+  <text x="998" y="302" font-size="16" fill="#334155">of the test and the control</text>
+  <text x="998" y="326" font-size="16" fill="#334155">is really on the screen.</text>
+  <line x1="998" y1="356" x2="1232" y2="356" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="998" y="380" font-size="13" fill="#64748b">contract + action checks</text>
+  <!-- tag font: monospace-like -->
+  <rect x="1295" y="150" width="270" height="250" rx="14" fill="#ffffff" stroke="#0ea5e9" stroke-width="2"/>
+  <circle cx="1329" cy="184" r="20" fill="#4f46e5"/>
+  <text x="1329" y="191" font-size="20" fill="#ffffff" font-weight="700" text-anchor="middle">5</text>
+  <text x="1313" y="242" font-size="20" fill="#0f172a" font-weight="700">Act and wait</text>
+  <text x="1313" y="278" font-size="16" fill="#334155">Tap on the phone, then wait</text>
+  <text x="1313" y="302" font-size="16" fill="#334155">for the screen to settle</text>
+  <text x="1313" y="326" font-size="16" fill="#334155">before looking again.</text>
+  <line x1="1313" y1="356" x2="1547" y2="356" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="1313" y="380" font-size="13" fill="#64748b">ADB, or simctl and idb</text>
+  <!-- tag font: monospace-like -->
+  <path d="M311,275 L346,275" stroke="#64748b" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <path d="M626,275 L661,275" stroke="#64748b" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <path d="M941,275 L976,275" stroke="#64748b" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <path d="M1256,275 L1291,275" stroke="#64748b" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <path d="M1430,406 L1430,450 L485,450 L485,408" stroke="#64748b" stroke-width="3" fill="none" stroke-dasharray="8 6" marker-end="url(#arrow)"/>
+  <rect x="560" y="436" width="480" height="36" rx="8" fill="#f8fafc" stroke="none" stroke-width="0"/>
+  <text x="800" y="460" font-size="17" fill="#475569" font-weight="700" text-anchor="middle">Repeat until done, or a limit is hit</text>
+  <rect x="35" y="470" width="700" height="200" rx="14" fill="#eef2ff" stroke="#6366f1" stroke-width="2"/>
+  <text x="65" y="518" font-size="22" fill="#312e81" font-weight="700">When the agent thinks it is finished</text>
+  <text x="65" y="562" font-size="18" fill="#334155">A second AI looks at the last screen and checks</text>
+  <text x="65" y="592" font-size="18" fill="#334155">that every step of the test was really done.</text>
+  <text x="65" y="622" font-size="18" fill="#334155">If it agrees, the run passes. If not, the run fails.</text>
+  <text x="800" y="500" font-size="20" fill="#0f172a" font-weight="700">Possible results</text>
+  <rect x="800" y="520" width="180" height="150" rx="12" fill="#ffffff" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="890" y="562" font-size="22" fill="#15803d" font-weight="700" text-anchor="middle">PASS</text>
+  <text x="890" y="592" font-size="14" fill="#334155" text-anchor="middle">The app did what the</text>
+  <text x="890" y="612" font-size="14" fill="#334155" text-anchor="middle">test asked.</text>
+  <rect x="995" y="520" width="180" height="150" rx="12" fill="#ffffff" stroke="#dc2626" stroke-width="2.5"/>
+  <text x="1085" y="562" font-size="22" fill="#b91c1c" font-weight="700" text-anchor="middle">FAIL</text>
+  <text x="1085" y="592" font-size="14" fill="#334155" text-anchor="middle">The app did not do</text>
+  <text x="1085" y="612" font-size="14" fill="#334155" text-anchor="middle">what the test asked.</text>
+  <rect x="1190" y="520" width="180" height="150" rx="12" fill="#ffffff" stroke="#d97706" stroke-width="2.5"/>
+  <text x="1280" y="562" font-size="22" fill="#b45309" font-weight="700" text-anchor="middle">STOPPED</text>
+  <text x="1280" y="592" font-size="14" fill="#334155" text-anchor="middle">The agent sent an</text>
+  <text x="1280" y="612" font-size="14" fill="#334155" text-anchor="middle">invalid action and</text>
+  <text x="1280" y="632" font-size="14" fill="#334155" text-anchor="middle">stopped.</text>
+  <rect x="1385" y="520" width="180" height="150" rx="12" fill="#ffffff" stroke="#64748b" stroke-width="2.5"/>
+  <text x="1475" y="562" font-size="22" fill="#475569" font-weight="700" text-anchor="middle">ERROR</text>
+  <text x="1475" y="592" font-size="14" fill="#334155" text-anchor="middle">Device, model, or</text>
+  <text x="1475" y="612" font-size="14" fill="#334155" text-anchor="middle">network error. App</text>
+  <text x="1475" y="632" font-size="14" fill="#334155" text-anchor="middle">was not judged.</text>
+  <text x="35" y="712" font-size="24" fill="#0f172a" font-weight="700">Under the hood</text>
+  <text x="35" y="740" font-size="16" fill="#64748b">The same flow, with the parts that make it work</text>
+  <rect x="35" y="762" width="366" height="228" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="53" y="796" font-size="19" fill="#0f172a" font-weight="700">Fast first, vision when needed</text>
+  <text x="53" y="828" font-size="15" fill="#334155">A small model answers from the list</text>
+  <text x="53" y="852" font-size="15" fill="#334155">of controls. A vision model reads the</text>
+  <text x="53" y="876" font-size="15" fill="#334155">screen only when it has to.</text>
+  <line x1="53" y1="944" x2="383" y2="944" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="53" y="970" font-size="13" fill="#4f46e5">Haiku · Claude or Gemini vision</text>
+  <rect x="423" y="762" width="366" height="228" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="441" y="796" font-size="19" fill="#0f172a" font-weight="700">A second opinion</text>
+  <text x="441" y="828" font-size="15" fill="#334155">A judge reviews every PASS, and</text>
+  <text x="441" y="852" font-size="15" fill="#334155">can check every tap before it is sent</text>
+  <text x="441" y="876" font-size="15" fill="#334155">if you turn that on.</text>
+  <line x1="441" y1="944" x2="771" y2="944" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="441" y="970" font-size="13" fill="#4f46e5">Sonnet final check · Gemini tap check</text>
+  <rect x="811" y="762" width="366" height="228" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="829" y="796" font-size="19" fill="#0f172a" font-weight="700">Real devices</text>
+  <text x="829" y="828" font-size="15" fill="#334155">Runs on Android phones and emulators,</text>
+  <text x="829" y="852" font-size="15" fill="#334155">and on iOS simulators on a Mac.</text>
+  <text x="829" y="876" font-size="15" fill="#334155">Apple Vision reads text on iOS.</text>
+  <line x1="829" y1="944" x2="1159" y2="944" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="829" y="970" font-size="13" fill="#4f46e5">ADB + UIAutomator · simctl + idb</text>
+  <rect x="1199" y="762" width="366" height="228" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="1217" y="796" font-size="19" fill="#0f172a" font-weight="700">Every run is recorded</text>
+  <text x="1217" y="828" font-size="15" fill="#334155">Each step is logged with its screenshots</text>
+  <text x="1217" y="852" font-size="15" fill="#334155">and cost. Passing runs can be replayed,</text>
+  <text x="1217" y="876" font-size="15" fill="#334155">skipping model calls for matched steps.</text>
+  <line x1="1217" y1="944" x2="1547" y2="944" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="1217" y="970" font-size="13" fill="#4f46e5">audit.jsonl · flow.html · cost.ts</text>
+</svg>
